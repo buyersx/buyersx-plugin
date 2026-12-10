@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>BuyersX</title>
+  <defs>
+    <linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="100" y1="402" x2="924" y2="622">
+      <stop offset="0.50" stop-color="#f56102"/>
+      <stop offset="0.66" stop-color="#006ae4"/>
+    </linearGradient>
+  </defs>
+  <circle cx="512" cy="512" r="512" fill="#041533"/>
+  <circle cx="512" cy="512" r="480" fill="none" stroke="url(#ring)" stroke-width="17"/>
+  <polygon points="667.7,208 810,208 364.6,810 213.8,810" fill="#006ae4" stroke="#006ae4" stroke-width="24" stroke-linejoin="round"/>
+  <polygon points="227.4,208 371.5,208 838,810 697,810" fill="#041533" stroke="#041533" stroke-width="56" stroke-linejoin="round"/>
+  <polygon points="227.4,208 371.5,208 838,810 697,810" fill="#f56102" stroke="#f56102" stroke-width="24" stroke-linejoin="round"/>
+</svg>
